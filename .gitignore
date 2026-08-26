@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.db
+*.db-journal
+.env
+.env.local
+.DS_Store
+*.log
+coverage/
+.vite/
+server/data/*.db
+.turbo/
+*.tsbuildinfo

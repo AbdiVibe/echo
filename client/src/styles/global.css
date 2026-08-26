@@ -1,0 +1,126 @@
+:root {
+  --bg-0: #05070c;
+  --bg-1: #0a0f1a;
+  --bg-2: #10182a;
+  --panel: rgba(12, 18, 32, 0.82);
+  --panel-border: rgba(120, 160, 220, 0.14);
+  --text: #e8eef8;
+  --muted: #8b9bb8;
+  --accent: #5ce1c5;
+  --accent-2: #7aa2ff;
+  --danger: #ff6b8a;
+  --warn: #f0c14a;
+  --glow: 0 0 24px rgba(92, 225, 197, 0.15);
+  --font: "Outfit", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  background: var(--bg-0);
+  color: var(--text);
+  font-family: var(--font);
+  overflow: hidden;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(90, 140, 255, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 20%, rgba(92, 225, 197, 0.08), transparent 55%),
+    radial-gradient(800px 600px at 50% 120%, rgba(140, 80, 220, 0.08), transparent 50%),
+    var(--bg-0);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--panel-border);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+button:hover {
+  border-color: rgba(92, 225, 197, 0.45);
+  background: rgba(92, 225, 197, 0.06);
+}
+
+button.active {
+  border-color: var(--accent);
+  background: rgba(92, 225, 197, 0.12);
+  box-shadow: var(--glow);
+}
+
+input,
+textarea {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 0.55rem 0.7rem;
+  outline: none;
+  width: 100%;
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgba(122, 162, 255, 0.55);
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(16px);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--panel-border);
+  color: var(--muted);
+}
+
+.tag.conflict {
+  border-color: rgba(255, 107, 138, 0.5);
+  color: var(--danger);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 160, 220, 0.25);
+  border-radius: 8px;
+}

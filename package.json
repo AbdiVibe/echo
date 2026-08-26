@@ -1,0 +1,36 @@
+{
+  "name": "echo-knowledge-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Echo — a living, temporal knowledge graph that turns information into an explorable universe",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w server && npm run build -w client",
+    "start": "npm run start -w server",
+    "seed": "npm run seed -w server",
+    "setup": "npm install && npm run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/echo"
+  },
+  "keywords": [
+    "knowledge-graph",
+    "temporal-graph",
+    "entity-resolution",
+    "provenance",
+    "visualization",
+    "rag"
+  ]
+}
